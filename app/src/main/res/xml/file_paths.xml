@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Cho phép chia sẻ các video MP4 được lưu trong thư mục riêng của ứng dụng -->
+    <files-path
+        name="recordings"
+        path="recordings/" />
+</paths>
